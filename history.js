@@ -395,6 +395,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.34,
     "video_file": "podcast_ep44_20261127_215128.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 45,
+    "topic": "From 'IYKYK' to 'Spill the Authenticity': Unpacking the Nuances of Truth and White Lies in Urban English",
+    "date": "2026-11-28T21:00:47.918101",
+    "duration_sec": 1273.41,
+    "duration_min": 21.22,
+    "video_file": "podcast_ep45_20261128_204856.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
