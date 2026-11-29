@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.22,
     "video_file": "podcast_ep45_20261128_204856.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "From 'Main Character' to 'Main Event': Owning Your Narrative & Making Your Mark",
+    "date": "2026-11-29T21:27:48.104420",
+    "duration_sec": 1379.38,
+    "duration_min": 22.99,
+    "video_file": "podcast_ep46_20261129_211212.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
