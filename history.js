@@ -413,6 +413,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.99,
     "video_file": "podcast_ep46_20261129_211212.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "From 'Chef's Kiss' to 'Low-Key Flex': Mastering Subtle Compliments & Understated Brags",
+    "date": "2026-12-01T04:00:17.855248",
+    "duration_sec": 1445.59,
+    "duration_min": 24.09,
+    "video_file": "podcast_ep47_20261201_034015.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
