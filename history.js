@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.09,
     "video_file": "podcast_ep47_20261201_034015.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "From 'Rent Free' to 'Living Your Best Life': Mastering the Lingo of Mindset & Manifestation",
+    "date": "2026-12-02T11:56:40.188359",
+    "duration_sec": 1344.48,
+    "duration_min": 22.41,
+    "video_file": "podcast_ep48_20261202_114140.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
