@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.41,
     "video_file": "podcast_ep48_20261202_114140.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "The Most Ridiculous English Idioms",
+    "date": "2026-12-03T15:57:51.690951",
+    "duration_sec": 1358.23,
+    "duration_min": 22.64,
+    "video_file": "podcast_ep49_20261203_154336.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
