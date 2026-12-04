@@ -439,5 +439,14 @@
     "duration_min": 22.64,
     "video_file": "podcast_ep49_20261203_154336.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "From 'Unalive' to 'Era': Decoding the Language of Modern Exaggeration & Dramatic Narratives",
+    "date": "2026-12-04T21:41:31.730003",
+    "duration_sec": 1439.54,
+    "duration_min": 23.99,
+    "video_file": "podcast_ep50_20261204_212508.mp4",
+    "platform": "None"
   }
 ]
