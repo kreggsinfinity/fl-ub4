@@ -448,5 +448,14 @@
     "duration_min": 23.99,
     "video_file": "podcast_ep50_20261204_212508.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "From 'Bet' to 'Big Mood': Mastering the Art of Understated Affirmation & Relatable Vibes",
+    "date": "2026-12-05T21:32:15.277838",
+    "duration_sec": 1450.2,
+    "duration_min": 24.17,
+    "video_file": "podcast_ep51_20261205_211235.mp4",
+    "platform": "None"
   }
 ]
