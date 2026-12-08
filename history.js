@@ -467,6 +467,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.81,
     "video_file": "podcast_ep52_20261206_210931.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "From 'Situationship' to 'Situationship-Proof': Navigating the Gray Areas of Modern Romance",
+    "date": "2026-12-08T03:02:13.846936",
+    "duration_sec": 1437.36,
+    "duration_min": 23.96,
+    "video_file": "podcast_ep53_20261208_025052.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
