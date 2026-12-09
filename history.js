@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.96,
     "video_file": "podcast_ep53_20261208_025052.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "From 'IYKYK' to 'No BS': Decoding the Art of Honest & Understated Communication",
+    "date": "2026-12-09T00:16:53.873177",
+    "duration_sec": 1392.6,
+    "duration_min": 23.21,
+    "video_file": "podcast_ep54_20261208_235802.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
