@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.45,
     "video_file": "podcast_ep55_20261210_035918.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "From 'It's Giving Vibes' to 'That's Wild': Decoding the Spectrum of Reactions and Unfiltered Opinions",
+    "date": "2026-12-11T06:48:01.750699",
+    "duration_sec": 1445.57,
+    "duration_min": 24.09,
+    "video_file": "podcast_ep56_20261211_062806.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
