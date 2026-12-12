@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.09,
     "video_file": "podcast_ep56_20261211_062806.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "From 'Main Character Energy' to 'Director's Cut': Owning Your Narrative & Scripting Your Success",
+    "date": "2026-12-12T06:43:08.441630",
+    "duration_sec": 1255.63,
+    "duration_min": 20.93,
+    "video_file": "podcast_ep57_20261212_062527.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
