@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.93,
     "video_file": "podcast_ep57_20261212_062527.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "From 'Gaslight' to 'Gatekeep': Unpacking the Darker Side of Internet Lingo",
+    "date": "2026-12-13T05:26:43.136564",
+    "duration_sec": 1354.27,
+    "duration_min": 22.57,
+    "video_file": "podcast_ep58_20261213_050730.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
