@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.57,
     "video_file": "podcast_ep58_20261213_050730.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "From 'Side Eye' to 'Spill It': Mastering the Art of Nuanced Social Cues & Undercover Gossip",
+    "date": "2026-12-14T04:34:02.709467",
+    "duration_sec": 1396.85,
+    "duration_min": 23.28,
+    "video_file": "podcast_ep59_20261214_041417.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
