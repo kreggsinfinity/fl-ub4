@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.55,
     "video_file": "podcast_ep61_20261216_062357.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "From 'It's Giving' to 'It's Giving Everything': Mastering the Art of Nuanced Expression",
+    "date": "2026-12-16T22:02:09.708666",
+    "duration_sec": 1400.78,
+    "duration_min": 23.35,
+    "video_file": "podcast_ep62_20261216_214915.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
