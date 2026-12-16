@@ -538,5 +538,14 @@
     "duration_min": 22.87,
     "video_file": "podcast_ep60_20261215_104034.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "From 'Late Bloomer' to 'Level Up': Mastering the Pace of Personal Growth",
+    "date": "2026-12-16T06:35:23.715711",
+    "duration_sec": 1233.12,
+    "duration_min": 20.55,
+    "video_file": "podcast_ep61_20261216_062357.mp4",
+    "platform": "None"
   }
 ]
