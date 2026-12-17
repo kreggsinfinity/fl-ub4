@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.35,
     "video_file": "podcast_ep62_20261216_214915.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "From 'Drip' to 'Snatched': Mastering the Lingo of Style, Confidence, and Instant Impact",
+    "date": "2026-12-17T18:31:31.577272",
+    "duration_sec": 1330.65,
+    "duration_min": 22.18,
+    "video_file": "podcast_ep63_20261217_181600.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
