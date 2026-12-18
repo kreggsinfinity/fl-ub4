@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.18,
     "video_file": "podcast_ep63_20261217_181600.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "From 'The Timeline' to 'In My Bag': Mastering Your Digital Reputation & Personal Power",
+    "date": "2026-12-18T18:15:58.577152",
+    "duration_sec": 1322.64,
+    "duration_min": 22.04,
+    "video_file": "podcast_ep64_20261218_180106.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
