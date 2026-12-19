@@ -575,6 +575,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.04,
     "video_file": "podcast_ep64_20261218_180106.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "From 'Touch Grass' to 'Unplugged': Reclaiming Your Real Life in a Digital World",
+    "date": "2026-12-19T17:43:37.746857",
+    "duration_sec": 1229.16,
+    "duration_min": 20.49,
+    "video_file": "podcast_ep65_20261219_172952.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
