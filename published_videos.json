@@ -583,5 +583,14 @@
     "duration_min": 20.49,
     "video_file": "podcast_ep65_20261219_172952.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "City Life & Subway Etiquette",
+    "date": "2026-12-20T17:53:27.597381",
+    "duration_sec": 1355.86,
+    "duration_min": 22.6,
+    "video_file": "podcast_ep66_20261220_173900.mp4",
+    "platform": "None"
   }
 ]
