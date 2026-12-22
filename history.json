@@ -601,5 +601,14 @@
     "duration_min": 20.79,
     "video_file": "podcast_ep67_20261221_213239.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "From 'It's Giving Vibes' to 'That's a Mood': Decoding Today's Emotional Lexicon",
+    "date": "2026-12-22T20:09:21.773320",
+    "duration_sec": 1271.76,
+    "duration_min": 21.2,
+    "video_file": "podcast_ep68_20261222_195109.mp4",
+    "platform": "None"
   }
 ]
