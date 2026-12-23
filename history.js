@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.2,
     "video_file": "podcast_ep68_20261222_195109.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "From 'Simp' to 'King': Navigating the Shifting Sands of Respect & Relationships",
+    "date": "2026-12-23T19:51:25.174626",
+    "duration_sec": 1356.0,
+    "duration_min": 22.6,
+    "video_file": "podcast_ep69_20261223_193215.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
