@@ -620,6 +620,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.6,
     "video_file": "podcast_ep69_20261223_193215.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "From 'It's Giving Ghosted' to 'The ick': Navigating Modern Dating's Wildest Turns",
+    "date": "2026-12-24T19:41:40.278457",
+    "duration_sec": 1278.91,
+    "duration_min": 21.32,
+    "video_file": "podcast_ep70_20261224_192712.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
