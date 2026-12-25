@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.32,
     "video_file": "podcast_ep70_20261224_192712.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "From 'Ghosted' to 'The ick': Navigating Modern Dating's Wildest Turns",
+    "date": "2026-12-25T19:32:42.717617",
+    "duration_sec": 1304.38,
+    "duration_min": 21.74,
+    "video_file": "podcast_ep71_20261225_191433.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
