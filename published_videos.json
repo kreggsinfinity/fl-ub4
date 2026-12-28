@@ -655,5 +655,14 @@
     "duration_min": 22.49,
     "video_file": "podcast_ep73_20261227_182348.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "From 'Cap' to 'No Cap': Navigating Truth, Lies, and the Art of the Real Talk",
+    "date": "2026-12-28T23:36:11.897622",
+    "duration_sec": 1339.8,
+    "duration_min": 22.33,
+    "video_file": "podcast_ep74_20261228_232101.mp4",
+    "platform": "None"
   }
 ]
