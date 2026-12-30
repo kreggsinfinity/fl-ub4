@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.73,
     "video_file": "podcast_ep75_20261229_204019.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "From 'Era' to 'Era-Defining': Mastering the Lingo of Personal Journeys & Milestones",
+    "date": "2026-12-30T22:12:38.263142",
+    "duration_sec": 1367.49,
+    "duration_min": 22.79,
+    "video_file": "podcast_ep76_20261230_215740.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
