@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.79,
     "video_file": "podcast_ep76_20261230_215740.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "From 'IYKYK' to 'Bet': Mastering Understated Confidence & The Art of the Subtle Win",
+    "date": "2026-12-31T20:42:25.919576",
+    "duration_sec": 1392.12,
+    "duration_min": 23.2,
+    "video_file": "podcast_ep77_20261231_202737.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
