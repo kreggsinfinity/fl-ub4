@@ -692,6 +692,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.2,
     "video_file": "podcast_ep77_20261231_202737.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 78,
+    "topic": "From 'Sus' to 'Slay': Decoding the Nuances of Modern Approval and Suspicion",
+    "date": "2027-01-01T20:55:14.019215",
+    "duration_sec": 1354.56,
+    "duration_min": 22.58,
+    "video_file": "podcast_ep78_20270101_204323.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
